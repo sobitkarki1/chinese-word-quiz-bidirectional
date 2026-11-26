@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f3ed">
+    <title>Chinese, one word at a time</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="wordmark" href="./" aria-label="Chinese, one word at a time home">
+          <span class="wordmark-icon" aria-hidden="true">文</span>
+          <span>little chinese</span>
+        </a>
+        <span class="level-label" id="level-label">OLD HSK · LEVELS 1–3</span>
+      </header>
+
+      <section class="quiz-card" aria-labelledby="page-title">
+        <div class="quiz-topline">
+          <div>
+            <p class="eyebrow">A LITTLE PRACTICE, EVERY DAY</p>
+            <h1 id="page-title">One word at a time.</h1>
+          </div>
+          <div class="score-pill" aria-live="polite">
+            <span class="score-star" aria-hidden="true">✳</span>
+            <span id="score">0</span>
+            <span class="score-label">correct</span>
+          </div>
+        </div>
+
+        <div class="progress-row" id="progress-row">
+          <div
+            class="progress-track"
+            role="progressbar"
+            aria-label="Quiz progress"
+            aria-valuemin="0"
+            aria-valuemax="10"
+            aria-valuenow="0"
+            id="progress-track"
+          >
+            <span class="progress-fill" id="progress-fill"></span>
+          </div>
+          <span class="progress-copy" id="progress-copy">1 / 10</span>
+        </div>
+
+        <div class="question-area" id="question-area">
+          <p class="prompt-label" id="prompt-label">WHAT DOES THIS MEAN?</p>
+          <p class="question" id="question" lang="zh">准备好了吗？</p>
+          <p class="question-hint" id="question-hint">Choose the best answer</p>
+        </div>
+
+        <div class="choices" id="choices" role="group" aria-label="Answer choices"></div>
+        <section class="feedback" id="feedback" aria-live="polite" hidden></section>
+        <p class="error-message" id="error-message" role="alert" hidden></p>
+
+        <button class="next-button" id="next-button" type="button" hidden>
+          Next word <span aria-hidden="true">→</span>
+        </button>
+
+        <section class="finished" id="finished" hidden>
+          <span class="finished-mark" aria-hidden="true">✳</span>
+          <p class="eyebrow">THAT'S A WRAP</p>
+          <h2>Nice work.</h2>
+          <p id="final-score"></p>
+          <button class="next-button restart-button" id="restart-button" type="button">
+            Practice again <span aria-hidden="true">↻</span>
+          </button>
+        </section>
+      </section>
+
+      <footer class="site-footer">
+        <span>Little by little, <span lang="zh">一点一点</span>.</span>
+        <span id="vocabulary-count">Old HSK vocabulary</span>
+      </footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

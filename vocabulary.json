@@ -1,0 +1,3572 @@
+[
+  {
+    "word": "爱",
+    "pinyin": "ài",
+    "meaning": "to love",
+    "level": 1
+  },
+  {
+    "word": "护照",
+    "pinyin": "hù zhào",
+    "meaning": "passport",
+    "level": 3
+  },
+  {
+    "word": "花",
+    "pinyin": "huā",
+    "meaning": "flower",
+    "level": 3
+  },
+  {
+    "word": "花园",
+    "pinyin": "huā yuán",
+    "meaning": "garden",
+    "level": 3
+  },
+  {
+    "word": "画",
+    "pinyin": "huà",
+    "meaning": "to draw",
+    "level": 3
+  },
+  {
+    "word": "坏",
+    "pinyin": "huài",
+    "meaning": "bad",
+    "level": 3
+  },
+  {
+    "word": "环境",
+    "pinyin": "huán jìng",
+    "meaning": "environment",
+    "level": 3
+  },
+  {
+    "word": "黑板",
+    "pinyin": "hēi bǎn",
+    "meaning": "blackboard",
+    "level": 3
+  },
+  {
+    "word": "换",
+    "pinyin": "huàn",
+    "meaning": "to change",
+    "level": 3
+  },
+  {
+    "word": "会议",
+    "pinyin": "huì yì",
+    "meaning": "meeting",
+    "level": 3
+  },
+  {
+    "word": "或者",
+    "pinyin": "huò zhě",
+    "meaning": "or",
+    "level": 3
+  },
+  {
+    "word": "机会",
+    "pinyin": "jī huì",
+    "meaning": "opportunity",
+    "level": 3
+  },
+  {
+    "word": "几乎",
+    "pinyin": "jī hū",
+    "meaning": "almost",
+    "level": 3
+  },
+  {
+    "word": "极",
+    "pinyin": "jí",
+    "meaning": "extremely",
+    "level": 3
+  },
+  {
+    "word": "记得",
+    "pinyin": "jì de",
+    "meaning": "to remember",
+    "level": 3
+  },
+  {
+    "word": "黄",
+    "pinyin": "huáng",
+    "meaning": "yellow",
+    "level": 3
+  },
+  {
+    "word": "河",
+    "pinyin": "hé",
+    "meaning": "river",
+    "level": 3
+  },
+  {
+    "word": "害怕",
+    "pinyin": "hài pà",
+    "meaning": "to be afraid",
+    "level": 3
+  },
+  {
+    "word": "还是",
+    "pinyin": "hái shi",
+    "meaning": "or",
+    "level": 3
+  },
+  {
+    "word": "感冒",
+    "pinyin": "gǎn mào",
+    "meaning": "to catch cold",
+    "level": 3
+  },
+  {
+    "word": "刚才",
+    "pinyin": "gāng cái",
+    "meaning": "(just) a moment ago",
+    "level": 3
+  },
+  {
+    "word": "根据",
+    "pinyin": "gēn jù",
+    "meaning": "according to",
+    "level": 3
+  },
+  {
+    "word": "跟",
+    "pinyin": "gēn",
+    "meaning": "heel",
+    "level": 3
+  },
+  {
+    "word": "更",
+    "pinyin": "gèng",
+    "meaning": "more",
+    "level": 3
+  },
+  {
+    "word": "公园",
+    "pinyin": "gōng yuán",
+    "meaning": "public park",
+    "level": 3
+  },
+  {
+    "word": "故事",
+    "pinyin": "gù shi",
+    "meaning": "narrative",
+    "level": 3
+  },
+  {
+    "word": "刮",
+    "pinyin": "guā",
+    "meaning": "to blow (of the wind)",
+    "level": 3
+  },
+  {
+    "word": "关",
+    "pinyin": "guān",
+    "meaning": "mountain pass",
+    "level": 3
+  },
+  {
+    "word": "关系",
+    "pinyin": "guān xì",
+    "meaning": "relationship",
+    "level": 3
+  },
+  {
+    "word": "关心",
+    "pinyin": "guān xīn",
+    "meaning": "to care for sth",
+    "level": 3
+  },
+  {
+    "word": "关于",
+    "pinyin": "guān yú",
+    "meaning": "pertaining to",
+    "level": 3
+  },
+  {
+    "word": "国家",
+    "pinyin": "guó jiā",
+    "meaning": "country",
+    "level": 3
+  },
+  {
+    "word": "果汁",
+    "pinyin": "guǒ zhī",
+    "meaning": "fruit juice",
+    "level": 3
+  },
+  {
+    "word": "过去",
+    "pinyin": "guò qu",
+    "meaning": "(in the) past",
+    "level": 3
+  },
+  {
+    "word": "季节",
+    "pinyin": "jì jié",
+    "meaning": "time",
+    "level": 3
+  },
+  {
+    "word": "敢",
+    "pinyin": "gǎn",
+    "meaning": "to dare",
+    "level": 3
+  },
+  {
+    "word": "检查",
+    "pinyin": "jiǎn chá",
+    "meaning": "inspection",
+    "level": 3
+  },
+  {
+    "word": "见面",
+    "pinyin": "jiàn miàn",
+    "meaning": "to meet",
+    "level": 3
+  },
+  {
+    "word": "句子",
+    "pinyin": "jù zi",
+    "meaning": "sentence",
+    "level": 3
+  },
+  {
+    "word": "决定",
+    "pinyin": "jué dìng",
+    "meaning": "to decide (to do something)",
+    "level": 3
+  },
+  {
+    "word": "渴",
+    "pinyin": "kě",
+    "meaning": "thirsty",
+    "level": 3
+  },
+  {
+    "word": "可爱",
+    "pinyin": "kě ài",
+    "meaning": "adorable",
+    "level": 3
+  },
+  {
+    "word": "刻",
+    "pinyin": "kè",
+    "meaning": "quarter (hour)",
+    "level": 3
+  },
+  {
+    "word": "客人",
+    "pinyin": "kè rén",
+    "meaning": "visitor",
+    "level": 3
+  },
+  {
+    "word": "举行",
+    "pinyin": "jǔ xíng",
+    "meaning": "to hold (a meeting",
+    "level": 3
+  },
+  {
+    "word": "空调",
+    "pinyin": "kōng tiáo",
+    "meaning": "air conditioning",
+    "level": 3
+  },
+  {
+    "word": "哭",
+    "pinyin": "kū",
+    "meaning": "to cry",
+    "level": 3
+  },
+  {
+    "word": "裤子",
+    "pinyin": "kù zi",
+    "meaning": "trousers",
+    "level": 3
+  },
+  {
+    "word": "筷子",
+    "pinyin": "kuài zi",
+    "meaning": "chopsticks",
+    "level": 3
+  },
+  {
+    "word": "蓝",
+    "pinyin": "lán",
+    "meaning": "blue",
+    "level": 3
+  },
+  {
+    "word": "老",
+    "pinyin": "lǎo",
+    "meaning": "prefix used before the surname of a person or a numeral indicating the order of birth of the children in a family or to indicate affection or familiarity",
+    "level": 3
+  },
+  {
+    "word": "离开",
+    "pinyin": "lí kāi",
+    "meaning": "to depart",
+    "level": 3
+  },
+  {
+    "word": "口",
+    "pinyin": "kǒu",
+    "meaning": "mouth",
+    "level": 3
+  },
+  {
+    "word": "旧",
+    "pinyin": "jiù",
+    "meaning": "old",
+    "level": 3
+  },
+  {
+    "word": "久",
+    "pinyin": "jiǔ",
+    "meaning": "(long) time",
+    "level": 3
+  },
+  {
+    "word": "经理",
+    "pinyin": "jīng lǐ",
+    "meaning": "manager",
+    "level": 3
+  },
+  {
+    "word": "健康",
+    "pinyin": "jiàn kāng",
+    "meaning": "health",
+    "level": 3
+  },
+  {
+    "word": "讲",
+    "pinyin": "jiǎng",
+    "meaning": "to speak",
+    "level": 3
+  },
+  {
+    "word": "教",
+    "pinyin": "jiāo",
+    "meaning": "to teach",
+    "level": 3
+  },
+  {
+    "word": "脚",
+    "pinyin": "jiǎo",
+    "meaning": "foot",
+    "level": 3
+  },
+  {
+    "word": "角",
+    "pinyin": "jiǎo",
+    "meaning": "angle",
+    "level": 3
+  },
+  {
+    "word": "接",
+    "pinyin": "jiē",
+    "meaning": "to receive",
+    "level": 3
+  },
+  {
+    "word": "街道",
+    "pinyin": "jiē dào",
+    "meaning": "street",
+    "level": 3
+  },
+  {
+    "word": "节目",
+    "pinyin": "jié mù",
+    "meaning": "program",
+    "level": 3
+  },
+  {
+    "word": "节日",
+    "pinyin": "jié rì",
+    "meaning": "holiday",
+    "level": 3
+  },
+  {
+    "word": "结婚",
+    "pinyin": "jié hūn",
+    "meaning": "to marry",
+    "level": 3
+  },
+  {
+    "word": "结束",
+    "pinyin": "jié shù",
+    "meaning": "termination",
+    "level": 3
+  },
+  {
+    "word": "解决",
+    "pinyin": "jiě jué",
+    "meaning": "to settle (a dispute)",
+    "level": 3
+  },
+  {
+    "word": "借",
+    "pinyin": "jiè",
+    "meaning": "to lend",
+    "level": 3
+  },
+  {
+    "word": "经常",
+    "pinyin": "jīng cháng",
+    "meaning": "day to day",
+    "level": 3
+  },
+  {
+    "word": "经过",
+    "pinyin": "jīng guò",
+    "meaning": "to pass",
+    "level": 3
+  },
+  {
+    "word": "简单",
+    "pinyin": "jiǎn dān",
+    "meaning": "simple",
+    "level": 3
+  },
+  {
+    "word": "干净",
+    "pinyin": "gān jìng",
+    "meaning": "clean",
+    "level": 3
+  },
+  {
+    "word": "复习",
+    "pinyin": "fù xí",
+    "meaning": "to review",
+    "level": 3
+  },
+  {
+    "word": "附近",
+    "pinyin": "fù jìn",
+    "meaning": "(in the) vicinity",
+    "level": 3
+  },
+  {
+    "word": "表示",
+    "pinyin": "biǎo shì",
+    "meaning": "to express",
+    "level": 3
+  },
+  {
+    "word": "表演",
+    "pinyin": "biǎo yǎn",
+    "meaning": "play",
+    "level": 3
+  },
+  {
+    "word": "别人",
+    "pinyin": "bié ren",
+    "meaning": "other people",
+    "level": 3
+  },
+  {
+    "word": "宾馆",
+    "pinyin": "bīn guǎn",
+    "meaning": "guesthouse",
+    "level": 3
+  },
+  {
+    "word": "冰箱",
+    "pinyin": "bīng xiāng",
+    "meaning": "icebox",
+    "level": 3
+  },
+  {
+    "word": "才",
+    "pinyin": "cái",
+    "meaning": "a moment ago",
+    "level": 3
+  },
+  {
+    "word": "变化",
+    "pinyin": "biàn huà",
+    "meaning": "change",
+    "level": 3
+  },
+  {
+    "word": "菜单",
+    "pinyin": "cài dān",
+    "meaning": "menu",
+    "level": 3
+  },
+  {
+    "word": "草",
+    "pinyin": "cǎo",
+    "meaning": "grass",
+    "level": 3
+  },
+  {
+    "word": "层",
+    "pinyin": "céng",
+    "meaning": "layer",
+    "level": 3
+  },
+  {
+    "word": "差",
+    "pinyin": "chà",
+    "meaning": "to differ from",
+    "level": 3
+  },
+  {
+    "word": "超市",
+    "pinyin": "chāo shì",
+    "meaning": "supermarket (abbr.)",
+    "level": 3
+  },
+  {
+    "word": "衬衫",
+    "pinyin": "chèn shān",
+    "meaning": "shirt",
+    "level": 3
+  },
+  {
+    "word": "成绩",
+    "pinyin": "chéng jì",
+    "meaning": "achievement",
+    "level": 3
+  },
+  {
+    "word": "参加",
+    "pinyin": "cān jiā",
+    "meaning": "to participate",
+    "level": 3
+  },
+  {
+    "word": "必须",
+    "pinyin": "bì xū",
+    "meaning": "to have to",
+    "level": 3
+  },
+  {
+    "word": "比赛",
+    "pinyin": "bǐ sài",
+    "meaning": "competition (sports etc)",
+    "level": 3
+  },
+  {
+    "word": "比较",
+    "pinyin": "bǐ jiào",
+    "meaning": "to compare",
+    "level": 3
+  },
+  {
+    "word": "矮",
+    "pinyin": "ǎi",
+    "meaning": "low",
+    "level": 3
+  },
+  {
+    "word": "爱好",
+    "pinyin": "ài hào",
+    "meaning": "to like",
+    "level": 3
+  },
+  {
+    "word": "安静",
+    "pinyin": "ān jìng",
+    "meaning": "quiet",
+    "level": 3
+  },
+  {
+    "word": "把",
+    "pinyin": "bǎ",
+    "meaning": "to hold",
+    "level": 3
+  },
+  {
+    "word": "搬",
+    "pinyin": "bān",
+    "meaning": "to move",
+    "level": 3
+  },
+  {
+    "word": "班",
+    "pinyin": "bān",
+    "meaning": "team",
+    "level": 3
+  },
+  {
+    "word": "半",
+    "pinyin": "bàn",
+    "meaning": "half",
+    "level": 3
+  },
+  {
+    "word": "办法",
+    "pinyin": "bàn fǎ",
+    "meaning": "means",
+    "level": 3
+  },
+  {
+    "word": "办公室",
+    "pinyin": "bàn gōng shì",
+    "meaning": "office",
+    "level": 3
+  },
+  {
+    "word": "帮忙",
+    "pinyin": "bāng máng",
+    "meaning": "to help",
+    "level": 3
+  },
+  {
+    "word": "包",
+    "pinyin": "bāo",
+    "meaning": "to cover",
+    "level": 3
+  },
+  {
+    "word": "饱",
+    "pinyin": "bǎo",
+    "meaning": "to eat till full",
+    "level": 3
+  },
+  {
+    "word": "北方",
+    "pinyin": "běi fāng",
+    "meaning": "north",
+    "level": 3
+  },
+  {
+    "word": "被",
+    "pinyin": "bèi",
+    "meaning": "quilt",
+    "level": 3
+  },
+  {
+    "word": "鼻子",
+    "pinyin": "bí zi",
+    "meaning": "nose",
+    "level": 3
+  },
+  {
+    "word": "城市",
+    "pinyin": "chéng shì",
+    "meaning": "city",
+    "level": 3
+  },
+  {
+    "word": "迟到",
+    "pinyin": "chí dào",
+    "meaning": "to arrive late",
+    "level": 3
+  },
+  {
+    "word": "出现",
+    "pinyin": "chū xiàn",
+    "meaning": "to appear",
+    "level": 3
+  },
+  {
+    "word": "除了",
+    "pinyin": "chú le",
+    "meaning": "besides",
+    "level": 3
+  },
+  {
+    "word": "东",
+    "pinyin": "dōng",
+    "meaning": "east",
+    "level": 3
+  },
+  {
+    "word": "动物",
+    "pinyin": "dòng wù",
+    "meaning": "animal",
+    "level": 3
+  },
+  {
+    "word": "短",
+    "pinyin": "duǎn",
+    "meaning": "short or brief",
+    "level": 3
+  },
+  {
+    "word": "段",
+    "pinyin": "duàn",
+    "meaning": "paragraph",
+    "level": 3
+  },
+  {
+    "word": "锻炼",
+    "pinyin": "duàn liàn",
+    "meaning": "to engage in physical exercise",
+    "level": 3
+  },
+  {
+    "word": "多么",
+    "pinyin": "duō me",
+    "meaning": "how (wonderful etc)",
+    "level": 3
+  },
+  {
+    "word": "饿",
+    "pinyin": "è",
+    "meaning": "to be hungry",
+    "level": 3
+  },
+  {
+    "word": "而且",
+    "pinyin": "ér qiě",
+    "meaning": "(not only ...) but also",
+    "level": 3
+  },
+  {
+    "word": "耳朵",
+    "pinyin": "ěr duo",
+    "meaning": "ear",
+    "level": 3
+  },
+  {
+    "word": "发烧",
+    "pinyin": "fā shāo",
+    "meaning": "to have a high temperature (from illness)",
+    "level": 3
+  },
+  {
+    "word": "发现",
+    "pinyin": "fā xiàn",
+    "meaning": "to find",
+    "level": 3
+  },
+  {
+    "word": "方便",
+    "pinyin": "fāng biàn",
+    "meaning": "convenient",
+    "level": 3
+  },
+  {
+    "word": "放",
+    "pinyin": "fàng",
+    "meaning": "to release",
+    "level": 3
+  },
+  {
+    "word": "放心",
+    "pinyin": "fàng xīn",
+    "meaning": "to feel relieved",
+    "level": 3
+  },
+  {
+    "word": "分",
+    "pinyin": "fēn",
+    "meaning": "to divide",
+    "level": 3
+  },
+  {
+    "word": "冬",
+    "pinyin": "dōng",
+    "meaning": "sound of beating a drum",
+    "level": 3
+  },
+  {
+    "word": "礼物",
+    "pinyin": "lǐ wù",
+    "meaning": "gift",
+    "level": 3
+  },
+  {
+    "word": "电子",
+    "pinyin": "diàn zǐ",
+    "meaning": "electronic",
+    "level": 3
+  },
+  {
+    "word": "地图",
+    "pinyin": "dì tú",
+    "meaning": "map",
+    "level": 3
+  },
+  {
+    "word": "厨房",
+    "pinyin": "chú fáng",
+    "meaning": "kitchen",
+    "level": 3
+  },
+  {
+    "word": "春",
+    "pinyin": "chūn",
+    "meaning": "spring (time)",
+    "level": 3
+  },
+  {
+    "word": "词语",
+    "pinyin": "cí yǔ",
+    "meaning": "word (general term including monosyllables through to short phrases)",
+    "level": 3
+  },
+  {
+    "word": "聪明",
+    "pinyin": "cōng ming",
+    "meaning": "acute (of sight and hearing)",
+    "level": 3
+  },
+  {
+    "word": "打扫",
+    "pinyin": "dǎ sǎo",
+    "meaning": "to clean",
+    "level": 3
+  },
+  {
+    "word": "打算",
+    "pinyin": "dǎ suàn",
+    "meaning": "to plan",
+    "level": 3
+  },
+  {
+    "word": "带",
+    "pinyin": "dài",
+    "meaning": "band",
+    "level": 3
+  },
+  {
+    "word": "担心",
+    "pinyin": "dān xīn",
+    "meaning": "anxious",
+    "level": 3
+  },
+  {
+    "word": "蛋糕",
+    "pinyin": "dàn gāo",
+    "meaning": "cake",
+    "level": 3
+  },
+  {
+    "word": "当然",
+    "pinyin": "dāng rán",
+    "meaning": "only natural",
+    "level": 3
+  },
+  {
+    "word": "地",
+    "pinyin": "de",
+    "meaning": "-ly",
+    "level": 3
+  },
+  {
+    "word": "灯",
+    "pinyin": "dēng",
+    "meaning": "lamp",
+    "level": 3
+  },
+  {
+    "word": "低",
+    "pinyin": "dī",
+    "meaning": "low",
+    "level": 3
+  },
+  {
+    "word": "地方",
+    "pinyin": "dì fang",
+    "meaning": "area",
+    "level": 3
+  },
+  {
+    "word": "地铁",
+    "pinyin": "dì tiě",
+    "meaning": "subway",
+    "level": 3
+  },
+  {
+    "word": "电梯",
+    "pinyin": "diàn tī",
+    "meaning": "elevator",
+    "level": 3
+  },
+  {
+    "word": "啊",
+    "pinyin": "a",
+    "meaning": "modal particle ending sentence",
+    "level": 3
+  },
+  {
+    "word": "历史",
+    "pinyin": "lì shǐ",
+    "meaning": "history",
+    "level": 3
+  },
+  {
+    "word": "练习",
+    "pinyin": "liàn xí",
+    "meaning": "exercise",
+    "level": 3
+  },
+  {
+    "word": "新鲜",
+    "pinyin": "xīn xiān",
+    "meaning": "fresh (experience",
+    "level": 3
+  },
+  {
+    "word": "信",
+    "pinyin": "xìn",
+    "meaning": "letter",
+    "level": 3
+  },
+  {
+    "word": "行李箱",
+    "pinyin": "xíng li xiāng",
+    "meaning": "suitcase",
+    "level": 3
+  },
+  {
+    "word": "兴趣",
+    "pinyin": "xìng qù",
+    "meaning": "interest (desire to know about sth)",
+    "level": 3
+  },
+  {
+    "word": "熊猫",
+    "pinyin": "xióng māo",
+    "meaning": "panda",
+    "level": 3
+  },
+  {
+    "word": "需要",
+    "pinyin": "xū yào",
+    "meaning": "to need",
+    "level": 3
+  },
+  {
+    "word": "新闻",
+    "pinyin": "xīn wén",
+    "meaning": "news",
+    "level": 3
+  },
+  {
+    "word": "选择",
+    "pinyin": "xuǎn zé",
+    "meaning": "to select",
+    "level": 3
+  },
+  {
+    "word": "要求",
+    "pinyin": "yāo qiú",
+    "meaning": "to request",
+    "level": 3
+  },
+  {
+    "word": "爷爷",
+    "pinyin": "yé ye",
+    "meaning": "(informal) father's father",
+    "level": 3
+  },
+  {
+    "word": "一定",
+    "pinyin": "yī dìng",
+    "meaning": "surely",
+    "level": 3
+  },
+  {
+    "word": "一共",
+    "pinyin": "yī gòng",
+    "meaning": "altogether",
+    "level": 3
+  },
+  {
+    "word": "一会儿",
+    "pinyin": "yī huì r",
+    "meaning": "a while",
+    "level": 3
+  },
+  {
+    "word": "一样",
+    "pinyin": "yī yàng",
+    "meaning": "same",
+    "level": 3
+  },
+  {
+    "word": "眼镜",
+    "pinyin": "yǎn jìng",
+    "meaning": "spectacles",
+    "level": 3
+  },
+  {
+    "word": "鞋",
+    "pinyin": "xié",
+    "meaning": "shoe",
+    "level": 3
+  },
+  {
+    "word": "校长",
+    "pinyin": "xiào zhǎng",
+    "meaning": "(college",
+    "level": 3
+  },
+  {
+    "word": "小心",
+    "pinyin": "xiǎo xīn",
+    "meaning": "to be careful",
+    "level": 3
+  },
+  {
+    "word": "忘记",
+    "pinyin": "wàng jì",
+    "meaning": "to forget",
+    "level": 3
+  },
+  {
+    "word": "为了",
+    "pinyin": "wèi le",
+    "meaning": "in order to",
+    "level": 3
+  },
+  {
+    "word": "为什么",
+    "pinyin": "wèi shén me",
+    "meaning": "why?",
+    "level": 3
+  },
+  {
+    "word": "位",
+    "pinyin": "wèi",
+    "meaning": "position",
+    "level": 3
+  },
+  {
+    "word": "文化",
+    "pinyin": "wén huà",
+    "meaning": "culture",
+    "level": 3
+  },
+  {
+    "word": "西",
+    "pinyin": "xī",
+    "meaning": "west",
+    "level": 3
+  },
+  {
+    "word": "习惯",
+    "pinyin": "xí guàn",
+    "meaning": "habit",
+    "level": 3
+  },
+  {
+    "word": "洗手间",
+    "pinyin": "xǐ shǒu jiān",
+    "meaning": "toilet",
+    "level": 3
+  },
+  {
+    "word": "洗澡",
+    "pinyin": "xǐ zǎo",
+    "meaning": "to bathe",
+    "level": 3
+  },
+  {
+    "word": "夏",
+    "pinyin": "xià",
+    "meaning": "summer",
+    "level": 3
+  },
+  {
+    "word": "先",
+    "pinyin": "xiān",
+    "meaning": "early",
+    "level": 3
+  },
+  {
+    "word": "香蕉",
+    "pinyin": "xiāng jiāo",
+    "meaning": "banana",
+    "level": 3
+  },
+  {
+    "word": "相同",
+    "pinyin": "xiāng tóng",
+    "meaning": "identical",
+    "level": 3
+  },
+  {
+    "word": "相信",
+    "pinyin": "xiāng xìn",
+    "meaning": "to be convinced (that sth is true)",
+    "level": 3
+  },
+  {
+    "word": "像",
+    "pinyin": "xiàng",
+    "meaning": "to resemble",
+    "level": 3
+  },
+  {
+    "word": "以后",
+    "pinyin": "yǐ hòu",
+    "meaning": "after",
+    "level": 3
+  },
+  {
+    "word": "万",
+    "pinyin": "wàn",
+    "meaning": "ten thousand",
+    "level": 3
+  },
+  {
+    "word": "以前",
+    "pinyin": "yǐ qián",
+    "meaning": "before",
+    "level": 3
+  },
+  {
+    "word": "一般",
+    "pinyin": "yī bān",
+    "meaning": "same",
+    "level": 3
+  },
+  {
+    "word": "照相机",
+    "pinyin": "zhào xiàng jī",
+    "meaning": "camera",
+    "level": 3
+  },
+  {
+    "word": "只",
+    "pinyin": "zhī / zhǐ",
+    "meaning": "classifier for birds and certain animals; but",
+    "level": 3
+  },
+  {
+    "word": "终于",
+    "pinyin": "zhōng yú",
+    "meaning": "at last",
+    "level": 3
+  },
+  {
+    "word": "中间",
+    "pinyin": "zhōng jiān",
+    "meaning": "between",
+    "level": 3
+  },
+  {
+    "word": "种",
+    "pinyin": "zhǒng",
+    "meaning": "abbr. for 物種|物种",
+    "level": 3
+  },
+  {
+    "word": "重要",
+    "pinyin": "zhòng yào",
+    "meaning": "important",
+    "level": 3
+  },
+  {
+    "word": "照片",
+    "pinyin": "zhào piàn",
+    "meaning": "photograph",
+    "level": 3
+  },
+  {
+    "word": "周末",
+    "pinyin": "zhōu mò",
+    "meaning": "weekend",
+    "level": 3
+  },
+  {
+    "word": "祝",
+    "pinyin": "zhù",
+    "meaning": "to wish",
+    "level": 3
+  },
+  {
+    "word": "注意",
+    "pinyin": "zhù yì",
+    "meaning": "to take note of",
+    "level": 3
+  },
+  {
+    "word": "字典",
+    "pinyin": "zì diǎn",
+    "meaning": "dictionary",
+    "level": 3
+  },
+  {
+    "word": "自己",
+    "pinyin": "zì jǐ",
+    "meaning": "oneself",
+    "level": 3
+  },
+  {
+    "word": "总是",
+    "pinyin": "zǒng shì",
+    "meaning": "always",
+    "level": 3
+  },
+  {
+    "word": "最近",
+    "pinyin": "zuì jìn",
+    "meaning": "recent",
+    "level": 3
+  },
+  {
+    "word": "主要",
+    "pinyin": "zhǔ yào",
+    "meaning": "main",
+    "level": 3
+  },
+  {
+    "word": "照顾",
+    "pinyin": "zhào gu",
+    "meaning": "to take care of",
+    "level": 3
+  },
+  {
+    "word": "着急",
+    "pinyin": "zháo jí",
+    "meaning": "to worry",
+    "level": 3
+  },
+  {
+    "word": "站",
+    "pinyin": "zhàn",
+    "meaning": "station",
+    "level": 3
+  },
+  {
+    "word": "一边",
+    "pinyin": "yī biān",
+    "meaning": "one side",
+    "level": 3
+  },
+  {
+    "word": "一直",
+    "pinyin": "yī zhí",
+    "meaning": "straight (in a straight line)",
+    "level": 3
+  },
+  {
+    "word": "音乐",
+    "pinyin": "yīn yuè",
+    "meaning": "music",
+    "level": 3
+  },
+  {
+    "word": "银行",
+    "pinyin": "yín háng",
+    "meaning": "bank",
+    "level": 3
+  },
+  {
+    "word": "应该",
+    "pinyin": "yīng gāi",
+    "meaning": "ought to",
+    "level": 3
+  },
+  {
+    "word": "影响",
+    "pinyin": "yǐng xiǎng",
+    "meaning": "an influence",
+    "level": 3
+  },
+  {
+    "word": "用",
+    "pinyin": "yòng",
+    "meaning": "to use",
+    "level": 3
+  },
+  {
+    "word": "游戏",
+    "pinyin": "yóu xì",
+    "meaning": "game",
+    "level": 3
+  },
+  {
+    "word": "有名",
+    "pinyin": "yǒu míng",
+    "meaning": "famous",
+    "level": 3
+  },
+  {
+    "word": "又",
+    "pinyin": "yòu",
+    "meaning": "(once) again",
+    "level": 3
+  },
+  {
+    "word": "遇到",
+    "pinyin": "yù dào",
+    "meaning": "to meet",
+    "level": 3
+  },
+  {
+    "word": "愿意",
+    "pinyin": "yuàn yì",
+    "meaning": "to wish",
+    "level": 3
+  },
+  {
+    "word": "越",
+    "pinyin": "yuè",
+    "meaning": "to exceed",
+    "level": 3
+  },
+  {
+    "word": "月亮",
+    "pinyin": "yuè liang",
+    "meaning": "moon",
+    "level": 3
+  },
+  {
+    "word": "云",
+    "pinyin": "yún",
+    "meaning": "cloud",
+    "level": 3
+  },
+  {
+    "word": "以为",
+    "pinyin": "yǐ wéi",
+    "meaning": "to believe",
+    "level": 3
+  },
+  {
+    "word": "碗",
+    "pinyin": "wǎn",
+    "meaning": "bowl",
+    "level": 3
+  },
+  {
+    "word": "完成",
+    "pinyin": "wán chéng",
+    "meaning": "to complete",
+    "level": 3
+  },
+  {
+    "word": "腿",
+    "pinyin": "tuǐ",
+    "meaning": "leg",
+    "level": 3
+  },
+  {
+    "word": "年轻",
+    "pinyin": "nián qīng",
+    "meaning": "young",
+    "level": 3
+  },
+  {
+    "word": "鸟",
+    "pinyin": "niǎo",
+    "meaning": "bird",
+    "level": 3
+  },
+  {
+    "word": "努力",
+    "pinyin": "nǔ lì",
+    "meaning": "great effort",
+    "level": 3
+  },
+  {
+    "word": "爬山",
+    "pinyin": "pá shān",
+    "meaning": "to climb a mountain",
+    "level": 3
+  },
+  {
+    "word": "盘子",
+    "pinyin": "pán zi",
+    "meaning": "tray",
+    "level": 3
+  },
+  {
+    "word": "胖",
+    "pinyin": "pàng",
+    "meaning": "fat",
+    "level": 3
+  },
+  {
+    "word": "年级",
+    "pinyin": "nián jí",
+    "meaning": "grade",
+    "level": 3
+  },
+  {
+    "word": "啤酒",
+    "pinyin": "pí jiǔ",
+    "meaning": "beer",
+    "level": 3
+  },
+  {
+    "word": "普通话",
+    "pinyin": "pǔ tōng huà",
+    "meaning": "Mandarin (common language)",
+    "level": 3
+  },
+  {
+    "word": "骑",
+    "pinyin": "qí",
+    "meaning": "to ride (an animal or bike)",
+    "level": 3
+  },
+  {
+    "word": "其实",
+    "pinyin": "qí shí",
+    "meaning": "actually",
+    "level": 3
+  },
+  {
+    "word": "其他",
+    "pinyin": "qí tā",
+    "meaning": "other",
+    "level": 3
+  },
+  {
+    "word": "奇怪",
+    "pinyin": "qí guài",
+    "meaning": "strange",
+    "level": 3
+  },
+  {
+    "word": "铅笔",
+    "pinyin": "qiān bǐ",
+    "meaning": "(lead) pencil",
+    "level": 3
+  },
+  {
+    "word": "葡萄",
+    "pinyin": "pú tao",
+    "meaning": "grape",
+    "level": 3
+  },
+  {
+    "word": "难过",
+    "pinyin": "nán guò",
+    "meaning": "to feel sad",
+    "level": 3
+  },
+  {
+    "word": "难",
+    "pinyin": "nán",
+    "meaning": "difficult (to...)",
+    "level": 3
+  },
+  {
+    "word": "南",
+    "pinyin": "nán",
+    "meaning": "south",
+    "level": 3
+  },
+  {
+    "word": "辆",
+    "pinyin": "liàng",
+    "meaning": "classifier for vehicles",
+    "level": 3
+  },
+  {
+    "word": "了解",
+    "pinyin": "liǎo jiě",
+    "meaning": "to understand",
+    "level": 3
+  },
+  {
+    "word": "邻居",
+    "pinyin": "lín jū",
+    "meaning": "neighbor",
+    "level": 3
+  },
+  {
+    "word": "楼",
+    "pinyin": "lóu",
+    "meaning": "house with more than 1 story",
+    "level": 3
+  },
+  {
+    "word": "绿",
+    "pinyin": "lǜ",
+    "meaning": "green",
+    "level": 3
+  },
+  {
+    "word": "马",
+    "pinyin": "mǎ",
+    "meaning": "horse",
+    "level": 3
+  },
+  {
+    "word": "马上",
+    "pinyin": "mǎ shàng",
+    "meaning": "at once",
+    "level": 3
+  },
+  {
+    "word": "满意",
+    "pinyin": "mǎn yì",
+    "meaning": "satisfied",
+    "level": 3
+  },
+  {
+    "word": "帽子",
+    "pinyin": "mào zi",
+    "meaning": "hat",
+    "level": 3
+  },
+  {
+    "word": "米",
+    "pinyin": "mǐ",
+    "meaning": "rice",
+    "level": 3
+  },
+  {
+    "word": "面包",
+    "pinyin": "miàn bāo",
+    "meaning": "bread",
+    "level": 3
+  },
+  {
+    "word": "面条",
+    "pinyin": "miàn tiáo",
+    "meaning": "noodles",
+    "level": 3
+  },
+  {
+    "word": "明白",
+    "pinyin": "míng bai",
+    "meaning": "clear",
+    "level": 3
+  },
+  {
+    "word": "拿",
+    "pinyin": "ná",
+    "meaning": "to hold",
+    "level": 3
+  },
+  {
+    "word": "奶奶",
+    "pinyin": "nǎi nai",
+    "meaning": "(informal) grandma (paternal grandmother)",
+    "level": 3
+  },
+  {
+    "word": "清楚",
+    "pinyin": "qīng chu",
+    "meaning": "clear",
+    "level": 3
+  },
+  {
+    "word": "秋",
+    "pinyin": "qiū",
+    "meaning": "a swing",
+    "level": 3
+  },
+  {
+    "word": "裙子",
+    "pinyin": "qún zi",
+    "meaning": "skirt",
+    "level": 3
+  },
+  {
+    "word": "然后",
+    "pinyin": "rán hòu",
+    "meaning": "after",
+    "level": 3
+  },
+  {
+    "word": "司机",
+    "pinyin": "sī jī",
+    "meaning": "chauffeur",
+    "level": 3
+  },
+  {
+    "word": "虽然",
+    "pinyin": "suī rán",
+    "meaning": "although",
+    "level": 3
+  },
+  {
+    "word": "太阳",
+    "pinyin": "tài yáng",
+    "meaning": "sun",
+    "level": 3
+  },
+  {
+    "word": "糖",
+    "pinyin": "táng",
+    "meaning": "sugar",
+    "level": 3
+  },
+  {
+    "word": "特别",
+    "pinyin": "tè bié",
+    "meaning": "especially",
+    "level": 3
+  },
+  {
+    "word": "疼",
+    "pinyin": "téng",
+    "meaning": "(it) hurts",
+    "level": 3
+  },
+  {
+    "word": "提高",
+    "pinyin": "tí gāo",
+    "meaning": "to raise",
+    "level": 3
+  },
+  {
+    "word": "体育",
+    "pinyin": "tǐ yù",
+    "meaning": "sports",
+    "level": 3
+  },
+  {
+    "word": "甜",
+    "pinyin": "tián",
+    "meaning": "sweet",
+    "level": 3
+  },
+  {
+    "word": "条",
+    "pinyin": "tiáo",
+    "meaning": "strip",
+    "level": 3
+  },
+  {
+    "word": "同事",
+    "pinyin": "tóng shì",
+    "meaning": "colleague",
+    "level": 3
+  },
+  {
+    "word": "同意",
+    "pinyin": "tóng yì",
+    "meaning": "to agree",
+    "level": 3
+  },
+  {
+    "word": "头发",
+    "pinyin": "tóu fa",
+    "meaning": "hair (on the head)",
+    "level": 3
+  },
+  {
+    "word": "突然",
+    "pinyin": "tū rán",
+    "meaning": "sudden",
+    "level": 3
+  },
+  {
+    "word": "图书馆",
+    "pinyin": "tú shū guǎn",
+    "meaning": "library",
+    "level": 3
+  },
+  {
+    "word": "水平",
+    "pinyin": "shuǐ píng",
+    "meaning": "level (of achievement etc)",
+    "level": 3
+  },
+  {
+    "word": "脸",
+    "pinyin": "liǎn",
+    "meaning": "face",
+    "level": 3
+  },
+  {
+    "word": "双",
+    "pinyin": "shuāng",
+    "meaning": "two",
+    "level": 3
+  },
+  {
+    "word": "数学",
+    "pinyin": "shù xué",
+    "meaning": "mathematics",
+    "level": 3
+  },
+  {
+    "word": "热情",
+    "pinyin": "rè qíng",
+    "meaning": "cordial",
+    "level": 3
+  },
+  {
+    "word": "认为",
+    "pinyin": "rèn wéi",
+    "meaning": "to believe",
+    "level": 3
+  },
+  {
+    "word": "认真",
+    "pinyin": "rèn zhēn",
+    "meaning": "conscientious",
+    "level": 3
+  },
+  {
+    "word": "容易",
+    "pinyin": "róng yì",
+    "meaning": "easy",
+    "level": 3
+  },
+  {
+    "word": "如果",
+    "pinyin": "rú guǒ",
+    "meaning": "if",
+    "level": 3
+  },
+  {
+    "word": "伞",
+    "pinyin": "sǎn",
+    "meaning": "umbrella",
+    "level": 3
+  },
+  {
+    "word": "上网",
+    "pinyin": "shàng wǎng",
+    "meaning": "to be on the internet",
+    "level": 3
+  },
+  {
+    "word": "生气",
+    "pinyin": "shēng qì",
+    "meaning": "angry",
+    "level": 3
+  },
+  {
+    "word": "声音",
+    "pinyin": "shēng yīn",
+    "meaning": "voice",
+    "level": 3
+  },
+  {
+    "word": "使",
+    "pinyin": "shǐ",
+    "meaning": "to make",
+    "level": 3
+  },
+  {
+    "word": "世界",
+    "pinyin": "shì jiè",
+    "meaning": "world",
+    "level": 3
+  },
+  {
+    "word": "瘦",
+    "pinyin": "shòu",
+    "meaning": "thin",
+    "level": 3
+  },
+  {
+    "word": "舒服",
+    "pinyin": "shū fu",
+    "meaning": "comfortable",
+    "level": 3
+  },
+  {
+    "word": "叔叔",
+    "pinyin": "shū shu",
+    "meaning": "father's younger brother",
+    "level": 3
+  },
+  {
+    "word": "树",
+    "pinyin": "shù",
+    "meaning": "tree",
+    "level": 3
+  },
+  {
+    "word": "刷",
+    "pinyin": "shuā",
+    "meaning": "to brush",
+    "level": 3
+  },
+  {
+    "word": "作业",
+    "pinyin": "zuò yè",
+    "meaning": "school assignment",
+    "level": 3
+  },
+  {
+    "word": "阿姨",
+    "pinyin": "ā yí",
+    "meaning": "maternal aunt",
+    "level": 3
+  },
+  {
+    "word": "最",
+    "pinyin": "zuì",
+    "meaning": "most",
+    "level": 2
+  },
+  {
+    "word": "时候",
+    "pinyin": "shí hou",
+    "meaning": "time",
+    "level": 1
+  },
+  {
+    "word": "是",
+    "pinyin": "shì",
+    "meaning": "is",
+    "level": 1
+  },
+  {
+    "word": "书",
+    "pinyin": "shū",
+    "meaning": "book",
+    "level": 1
+  },
+  {
+    "word": "水",
+    "pinyin": "shuǐ",
+    "meaning": "water",
+    "level": 1
+  },
+  {
+    "word": "水果",
+    "pinyin": "shuǐ guǒ",
+    "meaning": "fruit",
+    "level": 1
+  },
+  {
+    "word": "睡觉",
+    "pinyin": "shuì jiào",
+    "meaning": "to go to bed",
+    "level": 1
+  },
+  {
+    "word": "十",
+    "pinyin": "shí",
+    "meaning": "ten",
+    "level": 1
+  },
+  {
+    "word": "说话",
+    "pinyin": "shuō huà",
+    "meaning": "to speak",
+    "level": 1
+  },
+  {
+    "word": "岁",
+    "pinyin": "suì",
+    "meaning": "classifier for years (of age)",
+    "level": 1
+  },
+  {
+    "word": "他",
+    "pinyin": "tā",
+    "meaning": "he or him",
+    "level": 1
+  },
+  {
+    "word": "她",
+    "pinyin": "tā",
+    "meaning": "she",
+    "level": 1
+  },
+  {
+    "word": "太",
+    "pinyin": "tài",
+    "meaning": "highest",
+    "level": 1
+  },
+  {
+    "word": "天气",
+    "pinyin": "tiān qì",
+    "meaning": "weather",
+    "level": 1
+  },
+  {
+    "word": "听",
+    "pinyin": "tīng",
+    "meaning": "to listen",
+    "level": 1
+  },
+  {
+    "word": "四",
+    "pinyin": "sì",
+    "meaning": "four",
+    "level": 1
+  },
+  {
+    "word": "什么",
+    "pinyin": "shén me",
+    "meaning": "what?",
+    "level": 1
+  },
+  {
+    "word": "谁",
+    "pinyin": "shéi",
+    "meaning": "who",
+    "level": 1
+  },
+  {
+    "word": "少",
+    "pinyin": "shǎo",
+    "meaning": "few",
+    "level": 1
+  },
+  {
+    "word": "漂亮",
+    "pinyin": "piào liang",
+    "meaning": "pretty",
+    "level": 1
+  },
+  {
+    "word": "苹果",
+    "pinyin": "píng guǒ",
+    "meaning": "apple",
+    "level": 1
+  },
+  {
+    "word": "七",
+    "pinyin": "qī",
+    "meaning": "seven",
+    "level": 1
+  },
+  {
+    "word": "钱",
+    "pinyin": "qián",
+    "meaning": "coin",
+    "level": 1
+  },
+  {
+    "word": "前面",
+    "pinyin": "qián miàn",
+    "meaning": "ahead",
+    "level": 1
+  },
+  {
+    "word": "请",
+    "pinyin": "qǐng",
+    "meaning": "to ask",
+    "level": 1
+  },
+  {
+    "word": "去",
+    "pinyin": "qù",
+    "meaning": "to go",
+    "level": 1
+  },
+  {
+    "word": "热",
+    "pinyin": "rè",
+    "meaning": "to warm up",
+    "level": 1
+  },
+  {
+    "word": "人",
+    "pinyin": "rén",
+    "meaning": "man",
+    "level": 1
+  },
+  {
+    "word": "认识",
+    "pinyin": "rèn shi",
+    "meaning": "to know",
+    "level": 1
+  },
+  {
+    "word": "日",
+    "pinyin": "rì",
+    "meaning": "sun",
+    "level": 1
+  },
+  {
+    "word": "三",
+    "pinyin": "sān",
+    "meaning": "three",
+    "level": 1
+  },
+  {
+    "word": "商店",
+    "pinyin": "shāng diàn",
+    "meaning": "store",
+    "level": 1
+  },
+  {
+    "word": "上",
+    "pinyin": "shàng",
+    "meaning": "on top",
+    "level": 1
+  },
+  {
+    "word": "上午",
+    "pinyin": "shàng wǔ",
+    "meaning": "morning",
+    "level": 1
+  },
+  {
+    "word": "同学",
+    "pinyin": "tóng xué",
+    "meaning": "to study at the same school",
+    "level": 1
+  },
+  {
+    "word": "朋友",
+    "pinyin": "péng you",
+    "meaning": "friend",
+    "level": 1
+  },
+  {
+    "word": "喂",
+    "pinyin": "wèi",
+    "meaning": "to feed",
+    "level": 1
+  },
+  {
+    "word": "我们",
+    "pinyin": "wǒ men",
+    "meaning": "we",
+    "level": 1
+  },
+  {
+    "word": "医生",
+    "pinyin": "yī shēng",
+    "meaning": "doctor",
+    "level": 1
+  },
+  {
+    "word": "医院",
+    "pinyin": "yī yuàn",
+    "meaning": "hospital",
+    "level": 1
+  },
+  {
+    "word": "椅子",
+    "pinyin": "yǐ zi",
+    "meaning": "chair",
+    "level": 1
+  },
+  {
+    "word": "有",
+    "pinyin": "yǒu",
+    "meaning": "to have",
+    "level": 1
+  },
+  {
+    "word": "月",
+    "pinyin": "yuè",
+    "meaning": "moon",
+    "level": 1
+  },
+  {
+    "word": "在",
+    "pinyin": "zài",
+    "meaning": "(located) at",
+    "level": 1
+  },
+  {
+    "word": "衣服",
+    "pinyin": "yī fu",
+    "meaning": "clothes",
+    "level": 1
+  },
+  {
+    "word": "再见",
+    "pinyin": "zài jiàn",
+    "meaning": "goodbye",
+    "level": 1
+  },
+  {
+    "word": "怎么样",
+    "pinyin": "zěn me yàng",
+    "meaning": "how?",
+    "level": 1
+  },
+  {
+    "word": "这",
+    "pinyin": "zhè",
+    "meaning": "this",
+    "level": 1
+  },
+  {
+    "word": "中国",
+    "pinyin": "Zhōng guó",
+    "meaning": "China",
+    "level": 1
+  },
+  {
+    "word": "中午",
+    "pinyin": "zhōng wǔ",
+    "meaning": "noon",
+    "level": 1
+  },
+  {
+    "word": "住",
+    "pinyin": "zhù",
+    "meaning": "to live",
+    "level": 1
+  },
+  {
+    "word": "桌子",
+    "pinyin": "zhuō zi",
+    "meaning": "table",
+    "level": 1
+  },
+  {
+    "word": "怎么",
+    "pinyin": "zěn me",
+    "meaning": "how",
+    "level": 1
+  },
+  {
+    "word": "一",
+    "pinyin": "yī",
+    "meaning": "one",
+    "level": 1
+  },
+  {
+    "word": "学校",
+    "pinyin": "xué xiào",
+    "meaning": "school",
+    "level": 1
+  },
+  {
+    "word": "学习",
+    "pinyin": "xué xí",
+    "meaning": "to learn",
+    "level": 1
+  },
+  {
+    "word": "五",
+    "pinyin": "wǔ",
+    "meaning": "five",
+    "level": 1
+  },
+  {
+    "word": "喜欢",
+    "pinyin": "xǐ huan",
+    "meaning": "to like",
+    "level": 1
+  },
+  {
+    "word": "下",
+    "pinyin": "xià",
+    "meaning": "down",
+    "level": 1
+  },
+  {
+    "word": "下午",
+    "pinyin": "xià wǔ",
+    "meaning": "afternoon",
+    "level": 1
+  },
+  {
+    "word": "下雨",
+    "pinyin": "xià yǔ",
+    "meaning": "to rain",
+    "level": 1
+  },
+  {
+    "word": "先生",
+    "pinyin": "xiān sheng",
+    "meaning": "teacher",
+    "level": 1
+  },
+  {
+    "word": "现在",
+    "pinyin": "xiàn zài",
+    "meaning": "now",
+    "level": 1
+  },
+  {
+    "word": "想",
+    "pinyin": "xiǎng",
+    "meaning": "to think",
+    "level": 1
+  },
+  {
+    "word": "小",
+    "pinyin": "xiǎo",
+    "meaning": "small",
+    "level": 1
+  },
+  {
+    "word": "小姐",
+    "pinyin": "xiǎo jie",
+    "meaning": "young lady",
+    "level": 1
+  },
+  {
+    "word": "些",
+    "pinyin": "xiē",
+    "meaning": "some",
+    "level": 1
+  },
+  {
+    "word": "写",
+    "pinyin": "xiě",
+    "meaning": "to write",
+    "level": 1
+  },
+  {
+    "word": "谢谢",
+    "pinyin": "xiè xie",
+    "meaning": "to thank",
+    "level": 1
+  },
+  {
+    "word": "星期",
+    "pinyin": "xīng qī",
+    "meaning": "week",
+    "level": 1
+  },
+  {
+    "word": "学生",
+    "pinyin": "xué sheng",
+    "meaning": "student",
+    "level": 1
+  },
+  {
+    "word": "我",
+    "pinyin": "wǒ",
+    "meaning": "I",
+    "level": 1
+  },
+  {
+    "word": "女儿",
+    "pinyin": "nǚ ér",
+    "meaning": "daughter",
+    "level": 1
+  },
+  {
+    "word": "年",
+    "pinyin": "nián",
+    "meaning": "year",
+    "level": 1
+  },
+  {
+    "word": "你",
+    "pinyin": "nǐ",
+    "meaning": "you (informal",
+    "level": 1
+  },
+  {
+    "word": "都",
+    "pinyin": "dōu",
+    "meaning": "all",
+    "level": 1
+  },
+  {
+    "word": "读",
+    "pinyin": "dú",
+    "meaning": "to read",
+    "level": 1
+  },
+  {
+    "word": "对不起",
+    "pinyin": "duì bu qǐ",
+    "meaning": "unworthy",
+    "level": 1
+  },
+  {
+    "word": "多",
+    "pinyin": "duō",
+    "meaning": "many",
+    "level": 1
+  },
+  {
+    "word": "多少",
+    "pinyin": "duō shao",
+    "meaning": "how much",
+    "level": 1
+  },
+  {
+    "word": "儿子",
+    "pinyin": "ér zi",
+    "meaning": "son",
+    "level": 1
+  },
+  {
+    "word": "东西",
+    "pinyin": "dōng xi",
+    "meaning": "thing",
+    "level": 1
+  },
+  {
+    "word": "二",
+    "pinyin": "èr",
+    "meaning": "two",
+    "level": 1
+  },
+  {
+    "word": "飞机",
+    "pinyin": "fēi jī",
+    "meaning": "airplane",
+    "level": 1
+  },
+  {
+    "word": "分钟",
+    "pinyin": "fēn zhōng",
+    "meaning": "minute",
+    "level": 1
+  },
+  {
+    "word": "高兴",
+    "pinyin": "gāo xìng",
+    "meaning": "happy",
+    "level": 1
+  },
+  {
+    "word": "个",
+    "pinyin": "gè",
+    "meaning": "general measure word",
+    "level": 1
+  },
+  {
+    "word": "工作",
+    "pinyin": "gōng zuò",
+    "meaning": "to work",
+    "level": 1
+  },
+  {
+    "word": "狗",
+    "pinyin": "gǒu",
+    "meaning": "dog",
+    "level": 1
+  },
+  {
+    "word": "饭馆",
+    "pinyin": "fàn guǎn",
+    "meaning": "restaurant",
+    "level": 1
+  },
+  {
+    "word": "电影",
+    "pinyin": "diàn yǐng",
+    "meaning": "movie",
+    "level": 1
+  },
+  {
+    "word": "电视",
+    "pinyin": "diàn shì",
+    "meaning": "television",
+    "level": 1
+  },
+  {
+    "word": "电脑",
+    "pinyin": "diàn nǎo",
+    "meaning": "computer",
+    "level": 1
+  },
+  {
+    "word": "八",
+    "pinyin": "bā",
+    "meaning": "eight",
+    "level": 1
+  },
+  {
+    "word": "爸爸",
+    "pinyin": "bà ba",
+    "meaning": "(informal) father",
+    "level": 1
+  },
+  {
+    "word": "杯子",
+    "pinyin": "bēi zi",
+    "meaning": "cup",
+    "level": 1
+  },
+  {
+    "word": "北京",
+    "pinyin": "Běi jīng",
+    "meaning": "Beijing",
+    "level": 1
+  },
+  {
+    "word": "本",
+    "pinyin": "běn",
+    "meaning": "roots or stems of plants",
+    "level": 1
+  },
+  {
+    "word": "不客气",
+    "pinyin": "bù kè qi",
+    "meaning": "you're welcome",
+    "level": 1
+  },
+  {
+    "word": "不",
+    "pinyin": "bù",
+    "meaning": "(negative prefix)",
+    "level": 1
+  },
+  {
+    "word": "菜",
+    "pinyin": "cài",
+    "meaning": "dish (type of food)",
+    "level": 1
+  },
+  {
+    "word": "茶",
+    "pinyin": "chá",
+    "meaning": "tea",
+    "level": 1
+  },
+  {
+    "word": "吃",
+    "pinyin": "chī",
+    "meaning": "to eat",
+    "level": 1
+  },
+  {
+    "word": "出租车",
+    "pinyin": "chū zū chē",
+    "meaning": "taxi",
+    "level": 1
+  },
+  {
+    "word": "打电话",
+    "pinyin": "dǎ diàn huà",
+    "meaning": "to make a telephone call",
+    "level": 1
+  },
+  {
+    "word": "大",
+    "pinyin": "dà",
+    "meaning": "big",
+    "level": 1
+  },
+  {
+    "word": "的",
+    "pinyin": "de",
+    "meaning": "of",
+    "level": 1
+  },
+  {
+    "word": "点",
+    "pinyin": "diǎn",
+    "meaning": "point",
+    "level": 1
+  },
+  {
+    "word": "汉语",
+    "pinyin": "Hàn yǔ",
+    "meaning": "Chinese language",
+    "level": 1
+  },
+  {
+    "word": "好",
+    "pinyin": "hǎo",
+    "meaning": "good",
+    "level": 1
+  },
+  {
+    "word": "喝",
+    "pinyin": "hē",
+    "meaning": "to drink",
+    "level": 1
+  },
+  {
+    "word": "和",
+    "pinyin": "hé",
+    "meaning": "and",
+    "level": 1
+  },
+  {
+    "word": "零",
+    "pinyin": "líng",
+    "meaning": "zero",
+    "level": 1
+  },
+  {
+    "word": "六",
+    "pinyin": "liù",
+    "meaning": "six",
+    "level": 1
+  },
+  {
+    "word": "妈妈",
+    "pinyin": "mā ma",
+    "meaning": "mama",
+    "level": 1
+  },
+  {
+    "word": "吗",
+    "pinyin": "ma",
+    "meaning": "(question tag)",
+    "level": 1
+  },
+  {
+    "word": "买",
+    "pinyin": "mǎi",
+    "meaning": "to buy",
+    "level": 1
+  },
+  {
+    "word": "猫",
+    "pinyin": "māo",
+    "meaning": "cat",
+    "level": 1
+  },
+  {
+    "word": "没",
+    "pinyin": "méi",
+    "meaning": "(negative prefix for verbs)",
+    "level": 1
+  },
+  {
+    "word": "没关系",
+    "pinyin": "méi guān xi",
+    "meaning": "it doesn't matter",
+    "level": 1
+  },
+  {
+    "word": "米饭",
+    "pinyin": "mǐ fàn",
+    "meaning": "(cooked) rice",
+    "level": 1
+  },
+  {
+    "word": "明天",
+    "pinyin": "míng tiān",
+    "meaning": "tomorrow",
+    "level": 1
+  },
+  {
+    "word": "名字",
+    "pinyin": "míng zi",
+    "meaning": "name (of a person or thing)",
+    "level": 1
+  },
+  {
+    "word": "哪",
+    "pinyin": "nǎ",
+    "meaning": "how",
+    "level": 1
+  },
+  {
+    "word": "那",
+    "pinyin": "nà",
+    "meaning": "that",
+    "level": 1
+  },
+  {
+    "word": "呢",
+    "pinyin": "ne",
+    "meaning": "particle indicating that a previously asked question is to be applied to the preceding word (\"What about ...?\"",
+    "level": 1
+  },
+  {
+    "word": "能",
+    "pinyin": "néng",
+    "meaning": "to be able to",
+    "level": 1
+  },
+  {
+    "word": "里",
+    "pinyin": "lǐ",
+    "meaning": "li (Chinese mile)",
+    "level": 1
+  },
+  {
+    "word": "字",
+    "pinyin": "zì",
+    "meaning": "letter",
+    "level": 1
+  },
+  {
+    "word": "冷",
+    "pinyin": "lěng",
+    "meaning": "cold",
+    "level": 1
+  },
+  {
+    "word": "老师",
+    "pinyin": "lǎo shī",
+    "meaning": "teacher",
+    "level": 1
+  },
+  {
+    "word": "很",
+    "pinyin": "hěn",
+    "meaning": "(adverb of degree)",
+    "level": 1
+  },
+  {
+    "word": "后面",
+    "pinyin": "hòu mian",
+    "meaning": "rear",
+    "level": 1
+  },
+  {
+    "word": "回",
+    "pinyin": "huí",
+    "meaning": "to curve",
+    "level": 1
+  },
+  {
+    "word": "会",
+    "pinyin": "huì",
+    "meaning": "can",
+    "level": 1
+  },
+  {
+    "word": "火车站",
+    "pinyin": "huǒ chē zhàn",
+    "meaning": "train station",
+    "level": 1
+  },
+  {
+    "word": "几",
+    "pinyin": "jǐ",
+    "meaning": "how much",
+    "level": 1
+  },
+  {
+    "word": "家",
+    "pinyin": "jiā",
+    "meaning": "home",
+    "level": 1
+  },
+  {
+    "word": "叫",
+    "pinyin": "jiào",
+    "meaning": "to shout",
+    "level": 1
+  },
+  {
+    "word": "今天",
+    "pinyin": "jīn tiān",
+    "meaning": "today",
+    "level": 1
+  },
+  {
+    "word": "九",
+    "pinyin": "jiǔ",
+    "meaning": "nine",
+    "level": 1
+  },
+  {
+    "word": "开",
+    "pinyin": "kāi",
+    "meaning": "to open",
+    "level": 1
+  },
+  {
+    "word": "看",
+    "pinyin": "kàn",
+    "meaning": "to see",
+    "level": 1
+  },
+  {
+    "word": "看见",
+    "pinyin": "kàn jiàn",
+    "meaning": "to see",
+    "level": 1
+  },
+  {
+    "word": "块",
+    "pinyin": "kuài",
+    "meaning": "lump (of earth)",
+    "level": 1
+  },
+  {
+    "word": "来",
+    "pinyin": "lái",
+    "meaning": "to come",
+    "level": 1
+  },
+  {
+    "word": "了",
+    "pinyin": "le",
+    "meaning": "(modal particle intensifying preceding clause)",
+    "level": 1
+  },
+  {
+    "word": "左边",
+    "pinyin": "zuǒ bian",
+    "meaning": "left",
+    "level": 2
+  },
+  {
+    "word": "昨天",
+    "pinyin": "zuó tiān",
+    "meaning": "yesterday",
+    "level": 1
+  },
+  {
+    "word": "做",
+    "pinyin": "zuò",
+    "meaning": "to do",
+    "level": 1
+  },
+  {
+    "word": "所以",
+    "pinyin": "suǒ yǐ",
+    "meaning": "therefore",
+    "level": 2
+  },
+  {
+    "word": "它",
+    "pinyin": "tā",
+    "meaning": "it",
+    "level": 2
+  },
+  {
+    "word": "踢",
+    "pinyin": "tī",
+    "meaning": "to kick",
+    "level": 2
+  },
+  {
+    "word": "题",
+    "pinyin": "tí",
+    "meaning": "topic",
+    "level": 2
+  },
+  {
+    "word": "跳舞",
+    "pinyin": "tiào wǔ",
+    "meaning": "to dance",
+    "level": 2
+  },
+  {
+    "word": "外",
+    "pinyin": "wài",
+    "meaning": "outside",
+    "level": 2
+  },
+  {
+    "word": "送",
+    "pinyin": "sòng",
+    "meaning": "to deliver",
+    "level": 2
+  },
+  {
+    "word": "完",
+    "pinyin": "wán",
+    "meaning": "to finish",
+    "level": 2
+  },
+  {
+    "word": "晚上",
+    "pinyin": "wǎn shang",
+    "meaning": "evening",
+    "level": 2
+  },
+  {
+    "word": "为",
+    "pinyin": "wèi",
+    "meaning": "for",
+    "level": 2
+  },
+  {
+    "word": "问",
+    "pinyin": "wèn",
+    "meaning": "to ask",
+    "level": 2
+  },
+  {
+    "word": "问题",
+    "pinyin": "wèn tí",
+    "meaning": "question",
+    "level": 2
+  },
+  {
+    "word": "西瓜",
+    "pinyin": "xī guā",
+    "meaning": "watermelon",
+    "level": 2
+  },
+  {
+    "word": "希望",
+    "pinyin": "xī wàng",
+    "meaning": "to wish for",
+    "level": 2
+  },
+  {
+    "word": "玩",
+    "pinyin": "wán",
+    "meaning": "toy",
+    "level": 2
+  },
+  {
+    "word": "手机",
+    "pinyin": "shǒu jī",
+    "meaning": "cell phone",
+    "level": 2
+  },
+  {
+    "word": "手表",
+    "pinyin": "shǒu biǎo",
+    "meaning": "wrist watch",
+    "level": 2
+  },
+  {
+    "word": "事情",
+    "pinyin": "shì qing",
+    "meaning": "affair",
+    "level": 2
+  },
+  {
+    "word": "旁边",
+    "pinyin": "páng biān",
+    "meaning": "lateral",
+    "level": 2
+  },
+  {
+    "word": "跑步",
+    "pinyin": "pǎo bù",
+    "meaning": "to walk quickly",
+    "level": 2
+  },
+  {
+    "word": "便宜",
+    "pinyin": "pián yi",
+    "meaning": "small advantages",
+    "level": 2
+  },
+  {
+    "word": "票",
+    "pinyin": "piào",
+    "meaning": "ticket",
+    "level": 2
+  },
+  {
+    "word": "妻子",
+    "pinyin": "qī zi",
+    "meaning": "wife",
+    "level": 2
+  },
+  {
+    "word": "起床",
+    "pinyin": "qǐ chuáng",
+    "meaning": "to get out of bed",
+    "level": 2
+  },
+  {
+    "word": "千",
+    "pinyin": "qiān",
+    "meaning": "a swing",
+    "level": 2
+  },
+  {
+    "word": "晴",
+    "pinyin": "qíng",
+    "meaning": "clear",
+    "level": 2
+  },
+  {
+    "word": "去年",
+    "pinyin": "qù nián",
+    "meaning": "last year",
+    "level": 2
+  },
+  {
+    "word": "让",
+    "pinyin": "ràng",
+    "meaning": "to yield",
+    "level": 2
+  },
+  {
+    "word": "上班",
+    "pinyin": "shàng bān",
+    "meaning": "to go to work",
+    "level": 2
+  },
+  {
+    "word": "身体",
+    "pinyin": "shēn tǐ",
+    "meaning": "(human) body",
+    "level": 2
+  },
+  {
+    "word": "生病",
+    "pinyin": "shēng bìng",
+    "meaning": "to fall ill",
+    "level": 2
+  },
+  {
+    "word": "生日",
+    "pinyin": "shēng rì",
+    "meaning": "birthday",
+    "level": 2
+  },
+  {
+    "word": "时间",
+    "pinyin": "shí jiān",
+    "meaning": "time",
+    "level": 2
+  },
+  {
+    "word": "洗",
+    "pinyin": "xǐ",
+    "meaning": "to wash",
+    "level": 2
+  },
+  {
+    "word": "女人",
+    "pinyin": "nǚ rén",
+    "meaning": "woman",
+    "level": 2
+  },
+  {
+    "word": "向",
+    "pinyin": "xiàng",
+    "meaning": "towards",
+    "level": 2
+  },
+  {
+    "word": "笑",
+    "pinyin": "xiào",
+    "meaning": "laugh",
+    "level": 2
+  },
+  {
+    "word": "远",
+    "pinyin": "yuǎn",
+    "meaning": "far",
+    "level": 2
+  },
+  {
+    "word": "运动",
+    "pinyin": "yùn dòng",
+    "meaning": "to move",
+    "level": 2
+  },
+  {
+    "word": "再",
+    "pinyin": "zài",
+    "meaning": "again",
+    "level": 2
+  },
+  {
+    "word": "早上",
+    "pinyin": "zǎo shang",
+    "meaning": "early morning",
+    "level": 2
+  },
+  {
+    "word": "张",
+    "pinyin": "zhāng",
+    "meaning": "to open up",
+    "level": 2
+  },
+  {
+    "word": "丈夫",
+    "pinyin": "zhàng fu",
+    "meaning": "husband",
+    "level": 2
+  },
+  {
+    "word": "元",
+    "pinyin": "yuán",
+    "meaning": "Chinese monetary unit",
+    "level": 2
+  },
+  {
+    "word": "找",
+    "pinyin": "zhǎo",
+    "meaning": "to try to find",
+    "level": 2
+  },
+  {
+    "word": "真",
+    "pinyin": "zhēn",
+    "meaning": "really",
+    "level": 2
+  },
+  {
+    "word": "正在",
+    "pinyin": "zhèng zài",
+    "meaning": "in the process of (doing something or happening)",
+    "level": 2
+  },
+  {
+    "word": "知道",
+    "pinyin": "zhī dào",
+    "meaning": "to know",
+    "level": 2
+  },
+  {
+    "word": "准备",
+    "pinyin": "zhǔn bèi",
+    "meaning": "preparation",
+    "level": 2
+  },
+  {
+    "word": "自行车",
+    "pinyin": "zì xíng chē",
+    "meaning": "bicycle",
+    "level": 2
+  },
+  {
+    "word": "走",
+    "pinyin": "zǒu",
+    "meaning": "to walk",
+    "level": 2
+  },
+  {
+    "word": "着",
+    "pinyin": "zhe",
+    "meaning": "aspect particle indicating action in progress",
+    "level": 2
+  },
+  {
+    "word": "鱼",
+    "pinyin": "yú",
+    "meaning": "fish",
+    "level": 2
+  },
+  {
+    "word": "右边",
+    "pinyin": "yòu bian",
+    "meaning": "right side",
+    "level": 2
+  },
+  {
+    "word": "游泳",
+    "pinyin": "yóu yǒng",
+    "meaning": "swimming",
+    "level": 2
+  },
+  {
+    "word": "新",
+    "pinyin": "xīn",
+    "meaning": "new",
+    "level": 2
+  },
+  {
+    "word": "姓",
+    "pinyin": "xìng",
+    "meaning": "family name",
+    "level": 2
+  },
+  {
+    "word": "休息",
+    "pinyin": "xiū xi",
+    "meaning": "rest",
+    "level": 2
+  },
+  {
+    "word": "雪",
+    "pinyin": "xuě",
+    "meaning": "snow",
+    "level": 2
+  },
+  {
+    "word": "颜色",
+    "pinyin": "yán sè",
+    "meaning": "color",
+    "level": 2
+  },
+  {
+    "word": "眼睛",
+    "pinyin": "yǎn jing",
+    "meaning": "eye",
+    "level": 2
+  },
+  {
+    "word": "羊肉",
+    "pinyin": "yáng ròu",
+    "meaning": "mutton",
+    "level": 2
+  },
+  {
+    "word": "药",
+    "pinyin": "yào",
+    "meaning": "medicine",
+    "level": 2
+  },
+  {
+    "word": "要",
+    "pinyin": "yào",
+    "meaning": "important",
+    "level": 2
+  },
+  {
+    "word": "也",
+    "pinyin": "yě",
+    "meaning": "also",
+    "level": 2
+  },
+  {
+    "word": "已经",
+    "pinyin": "yǐ jīng",
+    "meaning": "already",
+    "level": 2
+  },
+  {
+    "word": "一起",
+    "pinyin": "yī qǐ",
+    "meaning": "in the same place",
+    "level": 2
+  },
+  {
+    "word": "意思",
+    "pinyin": "yì si",
+    "meaning": "idea",
+    "level": 2
+  },
+  {
+    "word": "阴",
+    "pinyin": "yīn",
+    "meaning": "overcast (weather)",
+    "level": 2
+  },
+  {
+    "word": "因为",
+    "pinyin": "yīn wèi",
+    "meaning": "because",
+    "level": 2
+  },
+  {
+    "word": "小时",
+    "pinyin": "xiǎo shí",
+    "meaning": "hour",
+    "level": 2
+  },
+  {
+    "word": "牛奶",
+    "pinyin": "niú nǎi",
+    "meaning": "cow's milk",
+    "level": 2
+  },
+  {
+    "word": "您",
+    "pinyin": "nín",
+    "meaning": "you (courteous",
+    "level": 2
+  },
+  {
+    "word": "男人",
+    "pinyin": "nán rén",
+    "meaning": "a man",
+    "level": 2
+  },
+  {
+    "word": "得",
+    "pinyin": "de / děi",
+    "meaning": "structural particle: used after a verb (or adjective as main verb); to have to",
+    "level": 2
+  },
+  {
+    "word": "弟弟",
+    "pinyin": "dì di",
+    "meaning": "younger brother",
+    "level": 2
+  },
+  {
+    "word": "第一",
+    "pinyin": "dì yī",
+    "meaning": "first",
+    "level": 2
+  },
+  {
+    "word": "懂",
+    "pinyin": "dǒng",
+    "meaning": "to understand",
+    "level": 2
+  },
+  {
+    "word": "房间",
+    "pinyin": "fáng jiān",
+    "meaning": "room",
+    "level": 2
+  },
+  {
+    "word": "非常",
+    "pinyin": "fēi cháng",
+    "meaning": "unusual",
+    "level": 2
+  },
+  {
+    "word": "到",
+    "pinyin": "dào",
+    "meaning": "to (a place)",
+    "level": 2
+  },
+  {
+    "word": "服务员",
+    "pinyin": "fú wù yuán",
+    "meaning": "waiter",
+    "level": 2
+  },
+  {
+    "word": "告诉",
+    "pinyin": "gào su",
+    "meaning": "to tell",
+    "level": 2
+  },
+  {
+    "word": "哥哥",
+    "pinyin": "gē ge",
+    "meaning": "older brother",
+    "level": 2
+  },
+  {
+    "word": "给",
+    "pinyin": "gěi",
+    "meaning": "to",
+    "level": 2
+  },
+  {
+    "word": "公共汽车",
+    "pinyin": "gōng gòng qì chē",
+    "meaning": "bus",
+    "level": 2
+  },
+  {
+    "word": "公斤",
+    "pinyin": "gōng jīn",
+    "meaning": "kilogram (kg)",
+    "level": 2
+  },
+  {
+    "word": "公司",
+    "pinyin": "gōng sī",
+    "meaning": "(business) company",
+    "level": 2
+  },
+  {
+    "word": "高",
+    "pinyin": "gāo",
+    "meaning": "high",
+    "level": 2
+  },
+  {
+    "word": "但是",
+    "pinyin": "dàn shì",
+    "meaning": "but",
+    "level": 2
+  },
+  {
+    "word": "大家",
+    "pinyin": "dà jiā",
+    "meaning": "everyone",
+    "level": 2
+  },
+  {
+    "word": "打篮球",
+    "pinyin": "dá lán qiú",
+    "meaning": "Play basketball",
+    "level": 2
+  },
+  {
+    "word": "吧",
+    "pinyin": "ba",
+    "meaning": "(modal particle indicating suggestion or surmise)",
+    "level": 2
+  },
+  {
+    "word": "白",
+    "pinyin": "bái",
+    "meaning": "white",
+    "level": 2
+  },
+  {
+    "word": "百",
+    "pinyin": "bǎi",
+    "meaning": "hundred",
+    "level": 2
+  },
+  {
+    "word": "帮助",
+    "pinyin": "bāng zhù",
+    "meaning": "assistance",
+    "level": 2
+  },
+  {
+    "word": "报纸",
+    "pinyin": "bào zhǐ",
+    "meaning": "newspaper",
+    "level": 2
+  },
+  {
+    "word": "比",
+    "pinyin": "bǐ",
+    "meaning": "(particle used for comparison and \"-er than\")",
+    "level": 2
+  },
+  {
+    "word": "别",
+    "pinyin": "bié",
+    "meaning": "to leave",
+    "level": 2
+  },
+  {
+    "word": "长",
+    "pinyin": "cháng / zhǎng",
+    "meaning": "length; chief",
+    "level": 2
+  },
+  {
+    "word": "唱歌",
+    "pinyin": "chàng gē",
+    "meaning": "to sing a song",
+    "level": 2
+  },
+  {
+    "word": "出",
+    "pinyin": "chū",
+    "meaning": "to go out",
+    "level": 2
+  },
+  {
+    "word": "穿",
+    "pinyin": "chuān",
+    "meaning": "to bore through",
+    "level": 2
+  },
+  {
+    "word": "船",
+    "pinyin": "chuán",
+    "meaning": "a boat",
+    "level": 2
+  },
+  {
+    "word": "次",
+    "pinyin": "cì",
+    "meaning": "next in sequence",
+    "level": 2
+  },
+  {
+    "word": "从",
+    "pinyin": "cóng",
+    "meaning": "from",
+    "level": 2
+  },
+  {
+    "word": "错",
+    "pinyin": "cuò",
+    "meaning": "mistake",
+    "level": 2
+  },
+  {
+    "word": "贵",
+    "pinyin": "guì",
+    "meaning": "expensive",
+    "level": 2
+  },
+  {
+    "word": "还",
+    "pinyin": "hái / huán",
+    "meaning": "still; to pay back",
+    "level": 2
+  },
+  {
+    "word": "孩子",
+    "pinyin": "hái zi",
+    "meaning": "child",
+    "level": 2
+  },
+  {
+    "word": "好吃",
+    "pinyin": "hǎo chī",
+    "meaning": "tasty",
+    "level": 2
+  },
+  {
+    "word": "可以",
+    "pinyin": "kě yǐ",
+    "meaning": "can",
+    "level": 2
+  },
+  {
+    "word": "课",
+    "pinyin": "kè",
+    "meaning": "subject",
+    "level": 2
+  },
+  {
+    "word": "快",
+    "pinyin": "kuài",
+    "meaning": "rapid",
+    "level": 2
+  },
+  {
+    "word": "快乐",
+    "pinyin": "kuài lè",
+    "meaning": "happy",
+    "level": 2
+  },
+  {
+    "word": "累",
+    "pinyin": "lèi",
+    "meaning": "tired",
+    "level": 2
+  },
+  {
+    "word": "离",
+    "pinyin": "lí",
+    "meaning": "to leave",
+    "level": 2
+  },
+  {
+    "word": "两",
+    "pinyin": "liǎng",
+    "meaning": "both",
+    "level": 2
+  },
+  {
+    "word": "路",
+    "pinyin": "lù",
+    "meaning": "road",
+    "level": 2
+  },
+  {
+    "word": "旅游",
+    "pinyin": "lǚ yóu",
+    "meaning": "trip",
+    "level": 2
+  },
+  {
+    "word": "卖",
+    "pinyin": "mài",
+    "meaning": "to sell",
+    "level": 2
+  },
+  {
+    "word": "慢",
+    "pinyin": "màn",
+    "meaning": "slow",
+    "level": 2
+  },
+  {
+    "word": "忙",
+    "pinyin": "máng",
+    "meaning": "busy",
+    "level": 2
+  },
+  {
+    "word": "每",
+    "pinyin": "měi",
+    "meaning": "each",
+    "level": 2
+  },
+  {
+    "word": "妹妹",
+    "pinyin": "mèi mei",
+    "meaning": "younger sister",
+    "level": 2
+  },
+  {
+    "word": "门",
+    "pinyin": "mén",
+    "meaning": "gate",
+    "level": 2
+  },
+  {
+    "word": "可能",
+    "pinyin": "kě néng",
+    "meaning": "might (happen)",
+    "level": 2
+  },
+  {
+    "word": "坐",
+    "pinyin": "zuò",
+    "meaning": "to sit",
+    "level": 1
+  },
+  {
+    "word": "考试",
+    "pinyin": "kǎo shì",
+    "meaning": "to take an exam",
+    "level": 2
+  },
+  {
+    "word": "咖啡",
+    "pinyin": "kā fēi",
+    "meaning": "coffee",
+    "level": 2
+  },
+  {
+    "word": "号",
+    "pinyin": "hào",
+    "meaning": "ordinal number",
+    "level": 2
+  },
+  {
+    "word": "黑",
+    "pinyin": "hēi",
+    "meaning": "black",
+    "level": 2
+  },
+  {
+    "word": "红",
+    "pinyin": "hóng",
+    "meaning": "red",
+    "level": 2
+  },
+  {
+    "word": "欢迎",
+    "pinyin": "huān yíng",
+    "meaning": "to welcome",
+    "level": 2
+  },
+  {
+    "word": "回答",
+    "pinyin": "huí dá",
+    "meaning": "to reply",
+    "level": 2
+  },
+  {
+    "word": "机场",
+    "pinyin": "jī chǎng",
+    "meaning": "airport",
+    "level": 2
+  },
+  {
+    "word": "鸡蛋",
+    "pinyin": "jī dàn",
+    "meaning": "(chicken) egg",
+    "level": 2
+  },
+  {
+    "word": "件",
+    "pinyin": "jiàn",
+    "meaning": "item",
+    "level": 2
+  },
+  {
+    "word": "教室",
+    "pinyin": "jiào shì",
+    "meaning": "classroom",
+    "level": 2
+  },
+  {
+    "word": "姐姐",
+    "pinyin": "jiě jie",
+    "meaning": "older sister",
+    "level": 2
+  },
+  {
+    "word": "介绍",
+    "pinyin": "jiè shào",
+    "meaning": "to introduce (sb to sb)",
+    "level": 2
+  },
+  {
+    "word": "进",
+    "pinyin": "jìn",
+    "meaning": "to advance",
+    "level": 2
+  },
+  {
+    "word": "近",
+    "pinyin": "jìn",
+    "meaning": "near",
+    "level": 2
+  },
+  {
+    "word": "就",
+    "pinyin": "jiù",
+    "meaning": "at once",
+    "level": 2
+  },
+  {
+    "word": "觉得",
+    "pinyin": "jué de",
+    "meaning": "to think",
+    "level": 2
+  },
+  {
+    "word": "开始",
+    "pinyin": "kāi shǐ",
+    "meaning": "to begin",
+    "level": 2
+  },
+  {
+    "word": "作用",
+    "pinyin": "zuò yòng",
+    "meaning": "to act on",
+    "level": 3
+  }
+]
